@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>jQuery Lab - Job Portal</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Load jQuery CDN first -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <h1>Job Portal</h1>
+
+    <!-- Registration Form -->
+    <form id="regForm">
+        <label>Name: <input id="name" type="text"></label>
+        <span class="error" id="nameError"></span><br>
+
+        <label>Email: <input id="email" type="text"></label>
+        <span class="error" id="emailError"></span><br>
+
+        <label>Password: <input id="password" type="password"></label>
+        <span class="error" id="passError"></span><br>
+
+        <label>Country:
+            <select id="country">
+                <option value="">Choose</option>
+                <option value="LK">Sri Lanka</option>
+                <option value="IN">India</option>
+            </select>
+        </label><br>
+
+        <button type="submit">Register</button>
+    </form>
+
+    <hr>
+
+    <!-- Job Search & Filter List -->
+    <h2>Available Jobs</h2>
+    <input id="search" placeholder="Search jobs..."> 
+    <span id="found"></span><br><br>
+
+    <button id="all">All</button> 
+    <button id="remote">Remote</button> 
+    <button id="office">Office</button>
+
+    <div id="jobs" style="margin-top: 15px;">
+        <div class="card remote">
+            <h3 class="title">Web Developer</h3>
+            <span class="salary">120,000 LKR</span> 
+            <button class="apply">Apply</button>
+        </div>
+        <div class="card office">
+            <h3 class="title">QA Engineer</h3>
+            <span class="salary">95,000 LKR</span> 
+            <button class="apply">Apply</button>
+        </div>
+        <div class="card remote">
+            <h3 class="title">Frontend Engineer</h3>
+            <span class="salary">150,000 LKR</span> 
+            <button class="apply">Apply</button>
+        </div>
+        <div class="card office">
+            <h3 class="title">DevOps Specialist</h3>
+            <span class="salary">180,000 LKR</span> 
+            <button class="apply">Apply</button>
+        </div>
+    </div>
+</body>
+</html>
