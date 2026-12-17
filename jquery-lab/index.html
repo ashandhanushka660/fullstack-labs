@@ -1,70 +1,250 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
-    <title>jQuery Lab - Job Portal</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Week 02 jQuery practical - To-Do List and FAQ Accordion">
+
+    <title>Week 02 - jQuery Practical</title>
+
+    <!-- CSS -->
     <link rel="stylesheet" href="style.css">
-    <!-- Load jQuery CDN first -->
+
+    <!-- jQuery Library -->
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <!-- Custom JavaScript -->
     <script src="script.js" defer></script>
 </head>
+
 <body>
-    <h1>Job Portal</h1>
 
-    <!-- Registration Form -->
-    <form id="regForm">
-        <label>Name: <input id="name" type="text"></label>
-        <span class="error" id="nameError"></span><br>
-
-        <label>Email: <input id="email" type="text"></label>
-        <span class="error" id="emailError"></span><br>
-
-        <label>Password: <input id="password" type="password"></label>
-        <span class="error" id="passError"></span><br>
-
-        <label>Country:
-            <select id="country">
-                <option value="">Choose</option>
-                <option value="LK">Sri Lanka</option>
-                <option value="IN">India</option>
-            </select>
-        </label><br>
-
-        <button type="submit">Register</button>
-    </form>
-
-    <hr>
-
-    <!-- Job Search & Filter List -->
-    <h2>Available Jobs</h2>
-    <input id="search" placeholder="Search jobs..."> 
-    <span id="found"></span><br><br>
-
-    <button id="all">All</button> 
-    <button id="remote">Remote</button> 
-    <button id="office">Office</button>
-
-    <div id="jobs" style="margin-top: 15px;">
-        <div class="card remote">
-            <h3 class="title">Web Developer</h3>
-            <span class="salary">120,000 LKR</span> 
-            <button class="apply">Apply</button>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <h1>Week 02 - jQuery Practical</h1>
+            <p>To-Do List, Task Filtering and FAQ Accordion</p>
         </div>
-        <div class="card office">
-            <h3 class="title">QA Engineer</h3>
-            <span class="salary">95,000 LKR</span> 
-            <button class="apply">Apply</button>
-        </div>
-        <div class="card remote">
-            <h3 class="title">Frontend Engineer</h3>
-            <span class="salary">150,000 LKR</span> 
-            <button class="apply">Apply</button>
-        </div>
-        <div class="card office">
-            <h3 class="title">DevOps Specialist</h3>
-            <span class="salary">180,000 LKR</span> 
-            <button class="apply">Apply</button>
-        </div>
-    </div>
+    </header>
+
+    <main class="container">
+
+        <!-- ================================= -->
+        <!-- TASK 1: TO-DO LIST -->
+        <!-- ================================= -->
+
+        <section class="todo-section">
+
+            <h2>My To-Do List</h2>
+
+            <p class="section-description">
+                Add tasks, mark them as completed and manage your daily work.
+            </p>
+
+            <!-- Task Input -->
+            <div class="task-input-area">
+
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="Enter a new task..."
+                    maxlength="100"
+                    autocomplete="off"
+                    aria-label="Enter a new task"
+                >
+
+                <button type="button" id="addBtn">
+                    Add Task
+                </button>
+
+            </div>
+
+            <!-- Validation Error -->
+            <p
+                id="todoError"
+                class="error-message"
+                role="alert"
+            ></p>
+
+            <!-- ================================= -->
+            <!-- TASK 2: TASK FILTERS -->
+            <!-- ================================= -->
+
+            <div class="filter-area">
+
+                <button
+                    type="button"
+                    class="btn-filter active"
+                    id="btnAll"
+                >
+                    All
+                </button>
+
+                <button
+                    type="button"
+                    class="btn-filter"
+                    id="btnActive"
+                >
+                    Active
+                </button>
+
+                <button
+                    type="button"
+                    class="btn-filter"
+                    id="btnCompleted"
+                >
+                    Completed
+                </button>
+
+            </div>
+
+            <!-- Task List -->
+            <ul id="taskList" aria-live="polite"></ul>
+
+            <!-- Remaining Task Counter -->
+            <div class="task-footer">
+
+                <span id="tasksLeft">
+                    0 tasks remaining
+                </span>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================================= -->
+        <!-- TASK 3: FAQ ACCORDION -->
+        <!-- ================================= -->
+
+        <section class="faq-section">
+
+            <h2>Frequently Asked Questions</h2>
+
+            <p class="section-description">
+                Click a question to reveal its answer.
+            </p>
+
+            <!-- FAQ 1 -->
+            <div class="faq-item">
+
+                <button
+                    type="button"
+                    class="faq-q"
+                    aria-expanded="false"
+                >
+                    What is jQuery?
+
+                    <span class="faq-icon">+</span>
+                </button>
+
+                <div class="faq-a">
+
+                    <p>
+                        jQuery is a lightweight JavaScript library that makes
+                        HTML document manipulation, event handling, animations
+                        and AJAX operations easier.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- FAQ 2 -->
+            <div class="faq-item">
+
+                <button
+                    type="button"
+                    class="faq-q"
+                    aria-expanded="false"
+                >
+                    What is the DOM?
+
+                    <span class="faq-icon">+</span>
+                </button>
+
+                <div class="faq-a">
+
+                    <p>
+                        DOM stands for Document Object Model. It represents
+                        an HTML document as a tree of objects that JavaScript
+                        and jQuery can access and manipulate.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- FAQ 3 -->
+            <div class="faq-item">
+
+                <button
+                    type="button"
+                    class="faq-q"
+                    aria-expanded="false"
+                >
+                    What is Event Delegation?
+
+                    <span class="faq-icon">+</span>
+                </button>
+
+                <div class="faq-a">
+
+                    <p>
+                        Event delegation attaches an event listener to a
+                        parent element so that it can handle events from
+                        matching child elements, including dynamically
+                        created elements.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- FAQ 4 -->
+            <div class="faq-item">
+
+                <button
+                    type="button"
+                    class="faq-q"
+                    aria-expanded="false"
+                >
+                    What is the difference between .text() and .html()?
+
+                    <span class="faq-icon">+</span>
+                </button>
+
+                <div class="faq-a">
+
+                    <p>
+                        The .text() method gets or sets plain text content.
+                        The .html() method gets or sets HTML markup inside
+                        an element.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <p>
+            Week 02 jQuery Practical | Full Stack Development
+        </p>
+
+    </footer>
+
 </body>
 </html>

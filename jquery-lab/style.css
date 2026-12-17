@@ -1,0 +1,253 @@
+
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f6f9;
+    color: #222;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+/* Header */
+.header {
+    background: #263b80;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+.header h1 {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+/* Main Sections */
+.todo-section,
+.faq-section {
+    background: white;
+    margin: 30px 0;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+h2 {
+    color: #263b80;
+    margin-bottom: 8px;
+}
+
+.section-description {
+    color: #666;
+    margin-bottom: 20px;
+}
+
+/* Task Input */
+.task-input-area {
+    display: flex;
+    gap: 10px;
+}
+
+#taskInput {
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    transition: background 0.2s ease;
+}
+
+#addBtn {
+    padding: 12px 20px;
+    background: #263b80;
+    color: white;
+}
+
+#addBtn:hover {
+    background: #192b63;
+}
+
+button:focus-visible,
+input:focus-visible {
+    outline: 3px solid #91b7ff;
+    outline-offset: 2px;
+}
+
+/* Error Message */
+.error-message {
+    color: #d62828;
+    font-size: 14px;
+    min-height: 22px;
+    margin-top: 5px;
+}
+
+/* Filters */
+.filter-area {
+    display: flex;
+    gap: 8px;
+    margin: 15px 0;
+    flex-wrap: wrap;
+}
+
+.btn-filter {
+    padding: 9px 17px;
+    background: #e8ebf2;
+    color: #333;
+}
+
+.btn-filter:hover {
+    background: #d8deeb;
+}
+
+.btn-filter.active {
+    background: #263b80;
+    color: white;
+}
+
+/* Task List */
+#taskList {
+    list-style: none;
+}
+
+.task-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 12px;
+    margin-bottom: 9px;
+    background: #f5f6fa;
+    border-radius: 6px;
+    border-left: 4px solid #263b80;
+}
+
+.task-text {
+    flex: 1;
+    overflow-wrap: anywhere;
+    cursor: pointer;
+}
+
+.task-item.completed .task-text {
+    text-decoration: line-through;
+    color: #888;
+}
+
+.delete-btn {
+    background: #e63946;
+    color: white;
+    padding: 7px 12px;
+    flex-shrink: 0;
+}
+
+.delete-btn:hover {
+    background: #b91d2a;
+}
+
+.empty-message {
+    color: #777;
+    text-align: center;
+    padding: 18px;
+}
+
+/* Task Counter */
+.task-footer {
+    border-top: 1px solid #eee;
+    margin-top: 15px;
+    padding-top: 12px;
+    color: #555;
+    font-size: 14px;
+}
+
+/* FAQ Accordion */
+.faq-item {
+    border: 1px solid #e2e5eb;
+    border-radius: 6px;
+    margin-bottom: 10px;
+    overflow: hidden;
+}
+
+.faq-q {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    text-align: left;
+    padding: 15px;
+    background: #f5f6fa;
+    color: #263b80;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.faq-q:hover {
+    background: #e9edf7;
+}
+
+.faq-icon {
+    font-size: 21px;
+    margin-left: 10px;
+}
+
+.faq-a {
+    display: none;
+    padding: 15px;
+    background: white;
+    color: #555;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    background: #263b80;
+    color: white;
+    padding: 18px;
+    margin-top: 40px;
+    font-size: 14px;
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 600px) {
+    .header h1 {
+        font-size: 22px;
+    }
+
+    .todo-section,
+    .faq-section {
+        padding: 18px;
+    }
+
+    .task-input-area {
+        flex-direction: column;
+    }
+
+    #addBtn {
+        width: 100%;
+    }
+
+    .filter-area {
+        gap: 6px;
+    }
+
+    .btn-filter {
+        flex: 1;
+        padding: 9px 10px;
+    }
+}
