@@ -1,0 +1,65 @@
+format,cacheMode,metric,metricLabel,unit,n,successRecords,validLcpRecords,validLcpPercent,mean,median,sd,min,max,ci95_low,ci95_high
+JPEG,cold,pageLoadTime,Page load time,ms,100,100,,,44.205,41.65,9.517346,34.0,90.9,42.316552,46.093448
+JPEG,cold,fcp,First Contentful Paint,ms,100,100,,,82.96,84.0,23.084351,48.0,148.0,78.379564,87.540436
+JPEG,cold,lcp,Largest Contentful Paint (valid image candidates),ms,100,100,100,100.0,85.0,88.0,23.553936,48.0,148.0,80.326388,89.673612
+JPEG,cold,imageLoadTime,Image resource duration,ms,100,100,,,6.749,6.25,2.38533,3.6,17.4,6.275699,7.222301
+JPEG,cold,transferSize,Transfer size,bytes,100,100,,,40460.0,32514.5,20630.73481,20720.0,94283.0,36366.414627,44553.585373
+JPEG,cold,encodedBodySize,Encoded body size,bytes,100,100,,,40160.0,32214.5,20630.73481,20420.0,93983.0,36066.414627,44253.585373
+JPEG,cold,decodedBodySize,Decoded HTTP body size,bytes,100,100,,,40160.0,32214.5,20630.73481,20420.0,93983.0,36066.414627,44253.585373
+JPEG,cold,decodedPixelBytes,Decoded pixel buffer size,bytes,100,100,,,2880000.0,2880000.0,0.0,2880000.0,2880000.0,2880000.0,2880000.0
+JPEG,warm,pageLoadTime,Page load time,ms,100,100,,,40.832,36.7,13.254973,28.0,112.8,38.201926,43.462074
+JPEG,warm,fcp,First Contentful Paint,ms,100,100,,,70.96,64.0,21.876568,48.0,164.0,66.619214,75.300786
+JPEG,warm,lcp,Largest Contentful Paint (valid image candidates),ms,100,100,100,100.0,75.68,64.0,28.481743,48.0,236.0,70.028604,81.331396
+JPEG,warm,imageLoadTime,Image resource duration,ms,100,100,,,2.901,2.55,1.478225,1.3,8.3,2.607688,3.194312
+JPEG,warm,transferSize,Transfer size,bytes,100,100,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+JPEG,warm,encodedBodySize,Encoded body size,bytes,100,100,,,40160.0,32214.5,20630.73481,20420.0,93983.0,36066.414627,44253.585373
+JPEG,warm,decodedBodySize,Decoded HTTP body size,bytes,100,100,,,40160.0,32214.5,20630.73481,20420.0,93983.0,36066.414627,44253.585373
+JPEG,warm,decodedPixelBytes,Decoded pixel buffer size,bytes,100,100,,,2880000.0,2880000.0,0.0,2880000.0,2880000.0,2880000.0,2880000.0
+PNG,cold,pageLoadTime,Page load time,ms,100,100,,,44.332,41.95,10.363104,31.5,98.3,42.275735,46.388265
+PNG,cold,fcp,First Contentful Paint,ms,100,100,,,79.72,80.0,21.282174,48.0,172.0,75.497155,83.942845
+PNG,cold,lcp,Largest Contentful Paint (valid image candidates),ms,100,100,100,100.0,80.88,80.0,22.681492,48.0,176.0,76.3795,85.3805
+PNG,cold,imageLoadTime,Image resource duration,ms,100,100,,,6.305,5.8,2.015715,3.7,12.6,5.905038,6.704962
+PNG,cold,transferSize,Transfer size,bytes,100,100,,,11526.9,11352.5,3524.285255,7655.0,19627.0,10827.605346,12226.194654
+PNG,cold,encodedBodySize,Encoded body size,bytes,100,100,,,11226.9,11052.5,3524.285255,7355.0,19327.0,10527.605346,11926.194654
+PNG,cold,decodedBodySize,Decoded HTTP body size,bytes,100,100,,,11226.9,11052.5,3524.285255,7355.0,19327.0,10527.605346,11926.194654
+PNG,cold,decodedPixelBytes,Decoded pixel buffer size,bytes,100,100,,,2976000.0,2880000.0,289450.890795,2880000.0,3840000.0,2918566.663583,3033433.336417
+PNG,warm,pageLoadTime,Page load time,ms,100,100,,,40.002,37.5,10.496262,26.9,81.1,37.919314,42.084686
+PNG,warm,fcp,First Contentful Paint,ms,100,100,,,65.36,60.0,18.900868,44.0,148.0,61.609658,69.110342
+PNG,warm,lcp,Largest Contentful Paint (valid image candidates),ms,100,100,100,100.0,67.12,60.0,21.563756,44.0,148.0,62.841283,71.398717
+PNG,warm,imageLoadTime,Image resource duration,ms,100,100,,,2.765,2.3,1.632831,1.1,12.8,2.441011,3.088989
+PNG,warm,transferSize,Transfer size,bytes,100,100,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+PNG,warm,encodedBodySize,Encoded body size,bytes,100,100,,,11226.9,11052.5,3524.285255,7355.0,19327.0,10527.605346,11926.194654
+PNG,warm,decodedBodySize,Decoded HTTP body size,bytes,100,100,,,11226.9,11052.5,3524.285255,7355.0,19327.0,10527.605346,11926.194654
+PNG,warm,decodedPixelBytes,Decoded pixel buffer size,bytes,100,100,,,2976000.0,2880000.0,289450.890795,2880000.0,3840000.0,2918566.663583,3033433.336417
+WebP,cold,pageLoadTime,Page load time,ms,100,100,,,44.69,41.7,11.631527,33.1,97.1,42.382053,46.997947
+WebP,cold,fcp,First Contentful Paint,ms,100,100,,,80.52,78.0,23.562717,48.0,168.0,75.844646,85.195354
+WebP,cold,lcp,Largest Contentful Paint (valid image candidates),ms,100,100,100,100.0,82.12,80.0,24.667191,48.0,168.0,77.225494,87.014506
+WebP,cold,imageLoadTime,Image resource duration,ms,100,100,,,6.089,5.6,2.080205,3.0,15.0,5.676242,6.501758
+WebP,cold,transferSize,Transfer size,bytes,100,100,,,17512.2,13867.0,11340.071952,6740.0,48810.0,15262.0837,19762.3163
+WebP,cold,encodedBodySize,Encoded body size,bytes,100,100,,,17212.2,13567.0,11340.071952,6440.0,48510.0,14962.0837,19462.3163
+WebP,cold,decodedBodySize,Decoded HTTP body size,bytes,100,100,,,17212.2,13567.0,11340.071952,6440.0,48510.0,14962.0837,19462.3163
+WebP,cold,decodedPixelBytes,Decoded pixel buffer size,bytes,100,100,,,2976000.0,2880000.0,289450.890795,2880000.0,3840000.0,2918566.663583,3033433.336417
+WebP,warm,pageLoadTime,Page load time,ms,100,100,,,38.304,36.2,9.30134,29.2,87.1,36.458412,40.149588
+WebP,warm,fcp,First Contentful Paint,ms,100,100,,,65.08,56.0,19.101896,44.0,124.0,61.289769,68.870231
+WebP,warm,lcp,Largest Contentful Paint (valid image candidates),ms,100,100,100,100.0,67.16,56.0,22.672334,44.0,136.0,62.661317,71.658683
+WebP,warm,imageLoadTime,Image resource duration,ms,100,100,,,2.564,2.3,1.395557,1.1,9.6,2.287091,2.840909
+WebP,warm,transferSize,Transfer size,bytes,100,100,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+WebP,warm,encodedBodySize,Encoded body size,bytes,100,100,,,17212.2,13567.0,11340.071952,6440.0,48510.0,14962.0837,19462.3163
+WebP,warm,decodedBodySize,Decoded HTTP body size,bytes,100,100,,,17212.2,13567.0,11340.071952,6440.0,48510.0,14962.0837,19462.3163
+WebP,warm,decodedPixelBytes,Decoded pixel buffer size,bytes,100,100,,,2976000.0,2880000.0,289450.890795,2880000.0,3840000.0,2918566.663583,3033433.336417
+AVIF,cold,pageLoadTime,Page load time,ms,100,100,,,46.523,41.55,16.679152,31.6,160.5,43.213494,49.832506
+AVIF,cold,fcp,First Contentful Paint,ms,100,100,,,95.16,94.0,49.509252,44.0,448.0,85.33629,104.98371
+AVIF,cold,lcp,Largest Contentful Paint (valid image candidates),ms,100,100,100,100.0,96.64,94.0,51.28087,44.0,448.0,86.464763,106.815237
+AVIF,cold,imageLoadTime,Image resource duration,ms,100,100,,,6.505,5.7,2.933518,2.6,18.8,5.922926,7.087074
+AVIF,cold,transferSize,Transfer size,bytes,100,100,,,4374.1,3729.0,2056.645373,2094.0,9235.0,3966.016939,4782.183061
+AVIF,cold,encodedBodySize,Encoded body size,bytes,100,100,,,4074.1,3429.0,2056.645373,1794.0,8935.0,3666.016939,4482.183061
+AVIF,cold,decodedBodySize,Decoded HTTP body size,bytes,100,100,,,4074.1,3429.0,2056.645373,1794.0,8935.0,3666.016939,4482.183061
+AVIF,cold,decodedPixelBytes,Decoded pixel buffer size,bytes,100,100,,,2880000.0,2880000.0,0.0,2880000.0,2880000.0,2880000.0,2880000.0
+AVIF,warm,pageLoadTime,Page load time,ms,100,100,,,38.121,36.2,8.837435,27.1,77.7,36.367461,39.874539
+AVIF,warm,fcp,First Contentful Paint,ms,100,100,,,72.0,60.0,26.171154,40.0,184.0,66.807075,77.192925
+AVIF,warm,lcp,Largest Contentful Paint (valid image candidates),ms,100,100,100,100.0,75.24,60.0,32.09428,40.0,184.0,68.871798,81.608202
+AVIF,warm,imageLoadTime,Image resource duration,ms,100,100,,,2.545,2.3,1.04923,1.0,6.6,2.33681,2.75319
+AVIF,warm,transferSize,Transfer size,bytes,100,100,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+AVIF,warm,encodedBodySize,Encoded body size,bytes,100,100,,,4074.1,3429.0,2056.645373,1794.0,8935.0,3666.016939,4482.183061
+AVIF,warm,decodedBodySize,Decoded HTTP body size,bytes,100,100,,,4074.1,3429.0,2056.645373,1794.0,8935.0,3666.016939,4482.183061
+AVIF,warm,decodedPixelBytes,Decoded pixel buffer size,bytes,100,100,,,2880000.0,2880000.0,0.0,2880000.0,2880000.0,2880000.0,2880000.0

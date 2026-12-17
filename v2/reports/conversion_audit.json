@@ -1,0 +1,383 @@
+{
+  "generatedAt": "2026-12-15T18:03:03.754919+00:00",
+  "tools": {
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers",
+    "libaomAv1Encoder": "libaom-av1 [libaom AV1]:",
+    "libwebpEncoder": "libwebp [libwebp WebP image]:",
+    "pillow": "13.0.0",
+    "pillowAvifPlugin": "1.6.0",
+    "python": "3.14.4",
+    "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.43"
+  },
+  "settings": {
+    "jpeg": "Pillow save(format='JPEG', quality=85, optimize=True, progressive=True)",
+    "png": "Pillow save(format='PNG', optimize=True); lossless; source colour mode preserved",
+    "webp": "Pillow save(format='WEBP', quality=80, method=6); alpha preserved when present",
+    "avif": "ffmpeg -c:v libaom-av1 -still-picture 1 -crf 30 -b:v 0 -cpu-used 6 -pix_fmt yuv420p -f avif"
+  },
+  "settingsNote": "The four settings are the project's documented nominal settings. They are format-specific encoder presets, not quality-matched operating points, so encoded size and measured fidelity are not a like-for-like efficiency comparison.",
+  "dimensions": {
+    "width": 1200,
+    "height": 800
+  },
+  "totals": {
+    "jpeg": 401600,
+    "png": 112269,
+    "webp": 172122,
+    "avif": 40741
+  },
+  "colourModes": {
+    "jpeg": {
+      "RGB": 10
+    },
+    "png": {
+      "RGB": 9,
+      "RGBA": 1
+    },
+    "webp": {
+      "RGB": 9,
+      "RGBA": 1
+    },
+    "avif": {
+      "RGB": 10
+    }
+  },
+  "transparency": {
+    "source": "10_transparent_abstract.png",
+    "sourceMode": "RGBA",
+    "transparentPixels": 896106,
+    "fullyTransparentPixels": 577508,
+    "formats": {
+      "jpeg": {
+        "decodedMode": "RGB",
+        "carriesAlpha": false,
+        "bytes": 29093,
+        "meanAbsErrorVsWhiteCompositeOnTransparentPixels": 0.0,
+        "alphaHandling": "composited on white (alpha discarded by encoder/pixel format)"
+      },
+      "png": {
+        "decodedMode": "RGBA",
+        "carriesAlpha": true,
+        "bytes": 12198,
+        "meanAbsErrorVsWhiteCompositeOnTransparentPixels": 255.0,
+        "alphaHandling": "preserved"
+      },
+      "webp": {
+        "decodedMode": "RGBA",
+        "carriesAlpha": true,
+        "bytes": 17956,
+        "meanAbsErrorVsWhiteCompositeOnTransparentPixels": 251.281,
+        "alphaHandling": "preserved"
+      },
+      "avif": {
+        "decodedMode": "RGB",
+        "carriesAlpha": false,
+        "bytes": 6392,
+        "meanAbsErrorVsWhiteCompositeOnTransparentPixels": 0.002,
+        "alphaHandling": "composited on white (alpha discarded by encoder/pixel format)"
+      }
+    }
+  },
+  "historicalVsCorrected": {
+    "filesCompared": 40,
+    "byteIdentical": 30,
+    "differingByFormat": {
+      "png": [
+        "01_sunset_landscape.png",
+        "02_mountain_lake.png",
+        "03_city_night.png",
+        "04_stylized_portrait.png",
+        "05_product_bottle.png",
+        "06_product_shoe.png",
+        "07_food_still_life.png",
+        "08_floral_illustration.png",
+        "09_geometric_graphic.png"
+      ],
+      "webp": [
+        "10_transparent_abstract.webp"
+      ]
+    }
+  },
+  "comparison": [
+    {
+      "format": "jpeg",
+      "file": "01_sunset_landscape.jpg",
+      "historicalBytes": 33645,
+      "correctedBytes": 33645,
+      "byteIdentical": true
+    },
+    {
+      "format": "jpeg",
+      "file": "02_mountain_lake.jpg",
+      "historicalBytes": 40417,
+      "correctedBytes": 40417,
+      "byteIdentical": true
+    },
+    {
+      "format": "jpeg",
+      "file": "03_city_night.jpg",
+      "historicalBytes": 58243,
+      "correctedBytes": 58243,
+      "byteIdentical": true
+    },
+    {
+      "format": "jpeg",
+      "file": "04_stylized_portrait.jpg",
+      "historicalBytes": 28557,
+      "correctedBytes": 28557,
+      "byteIdentical": true
+    },
+    {
+      "format": "jpeg",
+      "file": "05_product_bottle.jpg",
+      "historicalBytes": 20420,
+      "correctedBytes": 20420,
+      "byteIdentical": true
+    },
+    {
+      "format": "jpeg",
+      "file": "06_product_shoe.jpg",
+      "historicalBytes": 25596,
+      "correctedBytes": 25596,
+      "byteIdentical": true
+    },
+    {
+      "format": "jpeg",
+      "file": "07_food_still_life.jpg",
+      "historicalBytes": 40862,
+      "correctedBytes": 40862,
+      "byteIdentical": true
+    },
+    {
+      "format": "jpeg",
+      "file": "08_floral_illustration.jpg",
+      "historicalBytes": 30784,
+      "correctedBytes": 30784,
+      "byteIdentical": true
+    },
+    {
+      "format": "jpeg",
+      "file": "09_geometric_graphic.jpg",
+      "historicalBytes": 93983,
+      "correctedBytes": 93983,
+      "byteIdentical": true
+    },
+    {
+      "format": "jpeg",
+      "file": "10_transparent_abstract.jpg",
+      "historicalBytes": 29093,
+      "correctedBytes": 29093,
+      "byteIdentical": true
+    },
+    {
+      "format": "png",
+      "file": "01_sunset_landscape.png",
+      "historicalBytes": 13435,
+      "correctedBytes": 11541,
+      "byteIdentical": false
+    },
+    {
+      "format": "png",
+      "file": "02_mountain_lake.png",
+      "historicalBytes": 13103,
+      "correctedBytes": 11076,
+      "byteIdentical": false
+    },
+    {
+      "format": "png",
+      "file": "03_city_night.png",
+      "historicalBytes": 8997,
+      "correctedBytes": 7355,
+      "byteIdentical": false
+    },
+    {
+      "format": "png",
+      "file": "04_stylized_portrait.png",
+      "historicalBytes": 11715,
+      "correctedBytes": 9617,
+      "byteIdentical": false
+    },
+    {
+      "format": "png",
+      "file": "05_product_bottle.png",
+      "historicalBytes": 10041,
+      "correctedBytes": 7753,
+      "byteIdentical": false
+    },
+    {
+      "format": "png",
+      "file": "06_product_shoe.png",
+      "historicalBytes": 10131,
+      "correctedBytes": 7540,
+      "byteIdentical": false
+    },
+    {
+      "format": "png",
+      "file": "07_food_still_life.png",
+      "historicalBytes": 18297,
+      "correctedBytes": 14833,
+      "byteIdentical": false
+    },
+    {
+      "format": "png",
+      "file": "08_floral_illustration.png",
+      "historicalBytes": 13727,
+      "correctedBytes": 11029,
+      "byteIdentical": false
+    },
+    {
+      "format": "png",
+      "file": "09_geometric_graphic.png",
+      "historicalBytes": 21393,
+      "correctedBytes": 19327,
+      "byteIdentical": false
+    },
+    {
+      "format": "png",
+      "file": "10_transparent_abstract.png",
+      "historicalBytes": 12198,
+      "correctedBytes": 12198,
+      "byteIdentical": true
+    },
+    {
+      "format": "webp",
+      "file": "01_sunset_landscape.webp",
+      "historicalBytes": 12038,
+      "correctedBytes": 12038,
+      "byteIdentical": true
+    },
+    {
+      "format": "webp",
+      "file": "02_mountain_lake.webp",
+      "historicalBytes": 13818,
+      "correctedBytes": 13818,
+      "byteIdentical": true
+    },
+    {
+      "format": "webp",
+      "file": "03_city_night.webp",
+      "historicalBytes": 22422,
+      "correctedBytes": 22422,
+      "byteIdentical": true
+    },
+    {
+      "format": "webp",
+      "file": "04_stylized_portrait.webp",
+      "historicalBytes": 10588,
+      "correctedBytes": 10588,
+      "byteIdentical": true
+    },
+    {
+      "format": "webp",
+      "file": "05_product_bottle.webp",
+      "historicalBytes": 6440,
+      "correctedBytes": 6440,
+      "byteIdentical": true
+    },
+    {
+      "format": "webp",
+      "file": "06_product_shoe.webp",
+      "historicalBytes": 9970,
+      "correctedBytes": 9970,
+      "byteIdentical": true
+    },
+    {
+      "format": "webp",
+      "file": "07_food_still_life.webp",
+      "historicalBytes": 17064,
+      "correctedBytes": 17064,
+      "byteIdentical": true
+    },
+    {
+      "format": "webp",
+      "file": "08_floral_illustration.webp",
+      "historicalBytes": 13316,
+      "correctedBytes": 13316,
+      "byteIdentical": true
+    },
+    {
+      "format": "webp",
+      "file": "09_geometric_graphic.webp",
+      "historicalBytes": 48510,
+      "correctedBytes": 48510,
+      "byteIdentical": true
+    },
+    {
+      "format": "webp",
+      "file": "10_transparent_abstract.webp",
+      "historicalBytes": 17964,
+      "correctedBytes": 17956,
+      "byteIdentical": false
+    },
+    {
+      "format": "avif",
+      "file": "01_sunset_landscape.avif",
+      "historicalBytes": 3305,
+      "correctedBytes": 3305,
+      "byteIdentical": true
+    },
+    {
+      "format": "avif",
+      "file": "02_mountain_lake.avif",
+      "historicalBytes": 3408,
+      "correctedBytes": 3408,
+      "byteIdentical": true
+    },
+    {
+      "format": "avif",
+      "file": "03_city_night.avif",
+      "historicalBytes": 3996,
+      "correctedBytes": 3996,
+      "byteIdentical": true
+    },
+    {
+      "format": "avif",
+      "file": "04_stylized_portrait.avif",
+      "historicalBytes": 2434,
+      "correctedBytes": 2434,
+      "byteIdentical": true
+    },
+    {
+      "format": "avif",
+      "file": "05_product_bottle.avif",
+      "historicalBytes": 1794,
+      "correctedBytes": 1794,
+      "byteIdentical": true
+    },
+    {
+      "format": "avif",
+      "file": "06_product_shoe.avif",
+      "historicalBytes": 2304,
+      "correctedBytes": 2304,
+      "byteIdentical": true
+    },
+    {
+      "format": "avif",
+      "file": "07_food_still_life.avif",
+      "historicalBytes": 4723,
+      "correctedBytes": 4723,
+      "byteIdentical": true
+    },
+    {
+      "format": "avif",
+      "file": "08_floral_illustration.avif",
+      "historicalBytes": 3450,
+      "correctedBytes": 3450,
+      "byteIdentical": true
+    },
+    {
+      "format": "avif",
+      "file": "09_geometric_graphic.avif",
+      "historicalBytes": 8935,
+      "correctedBytes": 8935,
+      "byteIdentical": true
+    },
+    {
+      "format": "avif",
+      "file": "10_transparent_abstract.avif",
+      "historicalBytes": 6392,
+      "correctedBytes": 6392,
+      "byteIdentical": true
+    }
+  ]
+}

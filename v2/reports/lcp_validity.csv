@@ -1,0 +1,9 @@
+format,cacheMode,totalSuccessRecords,validImageLcp,validImageLcpPercent,lcpElements
+JPEG,cold,100,100,100.0,"{""IMG"": 100}"
+JPEG,warm,100,100,100.0,"{""IMG"": 100}"
+PNG,cold,100,100,100.0,"{""IMG"": 100}"
+PNG,warm,100,100,100.0,"{""IMG"": 100}"
+WebP,cold,100,100,100.0,"{""IMG"": 100}"
+WebP,warm,100,100,100.0,"{""IMG"": 100}"
+AVIF,cold,100,100,100.0,"{""IMG"": 100}"
+AVIF,warm,100,100,100.0,"{""IMG"": 100}"

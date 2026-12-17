@@ -1,0 +1,57 @@
+format,formatKey,cacheMode,metric,metricLabel,unit,n,validLcpRecords,mean,median,sd,min,max,ci95_low,ci95_high
+JPEG,jpeg,cold,pageLoadTime,Page load time,ms,100,,40.208,38.7,7.663131,32.1,95.3,38.687469,41.728531
+PNG,png,cold,pageLoadTime,Page load time,ms,100,,38.955,38.25,4.828061,32.3,62.2,37.997008,39.912992
+WebP,webp,cold,pageLoadTime,Page load time,ms,100,,39.117,37.65,5.820168,29.2,72.1,37.962152,40.271848
+AVIF,avif,cold,pageLoadTime,Page load time,ms,100,,40.21,37.8,9.248199,30.3,91.5,38.374957,42.045043
+JPEG,jpeg,warm,pageLoadTime,Page load time,ms,100,,35.064,34.3,4.400058,28.1,64.0,34.190933,35.937067
+PNG,png,warm,pageLoadTime,Page load time,ms,100,,34.489,33.5,5.144123,27.9,62.3,33.468294,35.509706
+WebP,webp,warm,pageLoadTime,Page load time,ms,100,,34.737,33.9,5.530716,27.3,67.7,33.639586,35.834414
+AVIF,avif,warm,pageLoadTime,Page load time,ms,100,,34.6,33.8,4.280211,27.9,52.3,33.750713,35.449287
+JPEG,jpeg,cold,fcp,First Contentful Paint,ms,100,,77.0,80.0,21.629572,48.0,188.0,72.708224,81.291776
+PNG,png,cold,fcp,First Contentful Paint,ms,100,,71.36,74.0,15.241835,48.0,136.0,68.335689,74.384311
+WebP,webp,cold,fcp,First Contentful Paint,ms,100,,74.04,80.0,16.551066,48.0,116.0,70.755909,77.324091
+AVIF,avif,cold,fcp,First Contentful Paint,ms,100,,82.08,84.0,26.260421,48.0,144.0,76.869363,87.290637
+JPEG,jpeg,warm,fcp,First Contentful Paint,ms,100,,61.44,56.0,14.545172,44.0,96.0,58.553922,64.326078
+PNG,png,warm,fcp,First Contentful Paint,ms,100,,58.76,52.0,13.13421,44.0,104.0,56.153888,61.366112
+WebP,webp,warm,fcp,First Contentful Paint,ms,100,,61.72,56.0,17.228166,40.0,108.0,58.301558,65.138442
+AVIF,avif,warm,fcp,First Contentful Paint,ms,100,,65.24,56.0,21.884509,44.0,124.0,60.897639,69.582361
+JPEG,jpeg,cold,lcp,Largest Contentful Paint (valid image candidates),ms,100,100,81.24,88.0,24.031595,48.0,188.0,76.47161,86.00839
+PNG,png,cold,lcp,Largest Contentful Paint (valid image candidates),ms,100,100,72.72,76.0,16.955128,48.0,136.0,69.355735,76.084265
+WebP,webp,cold,lcp,Largest Contentful Paint (valid image candidates),ms,100,100,74.96,80.0,17.630277,48.0,116.0,71.461771,78.458229
+AVIF,avif,cold,lcp,Largest Contentful Paint (valid image candidates),ms,100,100,83.52,84.0,28.217224,48.0,144.0,77.921091,89.118909
+JPEG,jpeg,warm,lcp,Largest Contentful Paint (valid image candidates),ms,100,100,65.28,56.0,20.379272,44.0,116.0,61.23631,69.32369
+PNG,png,warm,lcp,Largest Contentful Paint (valid image candidates),ms,100,100,60.08,52.0,15.86794,44.0,108.0,56.931456,63.228544
+WebP,webp,warm,lcp,Largest Contentful Paint (valid image candidates),ms,100,100,64.08,56.0,21.272489,40.0,124.0,59.859077,68.300923
+AVIF,avif,warm,lcp,Largest Contentful Paint (valid image candidates),ms,100,100,67.44,56.0,26.25759,44.0,144.0,62.229925,72.650075
+JPEG,jpeg,cold,imageLoadTime,Image resource duration,ms,100,,6.116,5.8,1.874481,3.6,15.5,5.744062,6.487938
+PNG,png,cold,imageLoadTime,Image resource duration,ms,100,,5.777,5.4,1.770799,2.8,13.3,5.425635,6.128365
+WebP,webp,cold,imageLoadTime,Image resource duration,ms,100,,5.618,5.4,1.383188,3.0,10.5,5.343546,5.892454
+AVIF,avif,cold,imageLoadTime,Image resource duration,ms,100,,5.609,5.4,1.987135,2.9,19.0,5.214709,6.003291
+JPEG,jpeg,warm,imageLoadTime,Image resource duration,ms,100,,2.619,2.25,1.172901,1.0,5.6,2.386271,2.851729
+PNG,png,warm,imageLoadTime,Image resource duration,ms,100,,2.431,2.2,1.062082,1.1,6.9,2.22026,2.64174
+WebP,webp,warm,imageLoadTime,Image resource duration,ms,100,,2.356,2.1,0.979829,1.2,6.2,2.161581,2.550419
+AVIF,avif,warm,imageLoadTime,Image resource duration,ms,100,,2.493,2.2,1.056988,1.1,5.6,2.283271,2.702729
+JPEG,jpeg,cold,transferSize,Transfer size,bytes,100,,40460.0,32514.5,20630.73481,20720.0,94283.0,36366.414627,44553.585373
+PNG,png,cold,transferSize,Transfer size,bytes,100,,11526.9,11352.5,3524.285255,7655.0,19627.0,10827.605346,12226.194654
+WebP,webp,cold,transferSize,Transfer size,bytes,100,,17512.2,13867.0,11340.071952,6740.0,48810.0,15262.0837,19762.3163
+AVIF,avif,cold,transferSize,Transfer size,bytes,100,,4374.1,3729.0,2056.645373,2094.0,9235.0,3966.016939,4782.183061
+JPEG,jpeg,warm,transferSize,Transfer size,bytes,100,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+PNG,png,warm,transferSize,Transfer size,bytes,100,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+WebP,webp,warm,transferSize,Transfer size,bytes,100,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+AVIF,avif,warm,transferSize,Transfer size,bytes,100,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+JPEG,jpeg,cold,encodedBodySize,Encoded body size,bytes,100,,40160.0,32214.5,20630.73481,20420.0,93983.0,36066.414627,44253.585373
+PNG,png,cold,encodedBodySize,Encoded body size,bytes,100,,11226.9,11052.5,3524.285255,7355.0,19327.0,10527.605346,11926.194654
+WebP,webp,cold,encodedBodySize,Encoded body size,bytes,100,,17212.2,13567.0,11340.071952,6440.0,48510.0,14962.0837,19462.3163
+AVIF,avif,cold,encodedBodySize,Encoded body size,bytes,100,,4074.1,3429.0,2056.645373,1794.0,8935.0,3666.016939,4482.183061
+JPEG,jpeg,warm,encodedBodySize,Encoded body size,bytes,100,,40160.0,32214.5,20630.73481,20420.0,93983.0,36066.414627,44253.585373
+PNG,png,warm,encodedBodySize,Encoded body size,bytes,100,,11226.9,11052.5,3524.285255,7355.0,19327.0,10527.605346,11926.194654
+WebP,webp,warm,encodedBodySize,Encoded body size,bytes,100,,17212.2,13567.0,11340.071952,6440.0,48510.0,14962.0837,19462.3163
+AVIF,avif,warm,encodedBodySize,Encoded body size,bytes,100,,4074.1,3429.0,2056.645373,1794.0,8935.0,3666.016939,4482.183061
+JPEG,jpeg,cold,decodedBodySize,Decoded HTTP body size,bytes,100,,40160.0,32214.5,20630.73481,20420.0,93983.0,36066.414627,44253.585373
+PNG,png,cold,decodedBodySize,Decoded HTTP body size,bytes,100,,11226.9,11052.5,3524.285255,7355.0,19327.0,10527.605346,11926.194654
+WebP,webp,cold,decodedBodySize,Decoded HTTP body size,bytes,100,,17212.2,13567.0,11340.071952,6440.0,48510.0,14962.0837,19462.3163
+AVIF,avif,cold,decodedBodySize,Decoded HTTP body size,bytes,100,,4074.1,3429.0,2056.645373,1794.0,8935.0,3666.016939,4482.183061
+JPEG,jpeg,warm,decodedBodySize,Decoded HTTP body size,bytes,100,,40160.0,32214.5,20630.73481,20420.0,93983.0,36066.414627,44253.585373
+PNG,png,warm,decodedBodySize,Decoded HTTP body size,bytes,100,,11226.9,11052.5,3524.285255,7355.0,19327.0,10527.605346,11926.194654
+WebP,webp,warm,decodedBodySize,Decoded HTTP body size,bytes,100,,17212.2,13567.0,11340.071952,6440.0,48510.0,14962.0837,19462.3163
+AVIF,avif,warm,decodedBodySize,Decoded HTTP body size,bytes,100,,4074.1,3429.0,2056.645373,1794.0,8935.0,3666.016939,4482.183061

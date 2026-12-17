@@ -1,0 +1,106 @@
+{
+  "generatedAt": "2026-12-15T18:09:56.511864+00:00",
+  "csv": "/home/ashan/research paper assingment/research/website/v2/results/pilot_v2_2026-12-15_180318.csv",
+  "json": "/home/ashan/research paper assingment/research/website/v2/results/pilot_v2_2026-12-15_180318.json",
+  "records": 240,
+  "successful": 240,
+  "failed": 0,
+  "validImageLcp": 240,
+  "validImageLcpPercent": 100.0,
+  "perFormatValidPercent": {
+    "JPEG": 100.0,
+    "PNG": 100.0,
+    "WebP": 100.0,
+    "AVIF": 100.0
+  },
+  "checks": [
+    {
+      "check": "Planned records accounted for",
+      "passed": true,
+      "detail": "240 records, expected 240"
+    },
+    {
+      "check": "All measurements successful",
+      "passed": true,
+      "detail": "240 successful, 0 failed"
+    },
+    {
+      "check": "Every image URL maps to the correct format",
+      "passed": true,
+      "detail": "0 mismatches"
+    },
+    {
+      "check": "Encoded body size equals file size",
+      "passed": true,
+      "detail": "0 mismatches"
+    },
+    {
+      "check": "Natural dimensions are 1200 x 800",
+      "passed": true,
+      "detail": "0 mismatches"
+    },
+    {
+      "check": "Image HTTP status is 200 (or cache hit with 0 transfer)",
+      "passed": true,
+      "detail": "0 unexpected statuses"
+    },
+    {
+      "check": "At least 95% of records have a valid image LCP",
+      "passed": true,
+      "detail": "240/240 = 100.0%"
+    },
+    {
+      "check": "Every format has valid image LCP records",
+      "passed": true,
+      "detail": "JPEG 60/60, PNG 60/60, WebP 60/60, AVIF 60/60"
+    },
+    {
+      "check": "No format-specific LCP failure (each format >= 95%)",
+      "passed": true,
+      "detail": "JPEG 100.0%, PNG 100.0%, WebP 100.0%, AVIF 100.0%"
+    },
+    {
+      "check": "Cold records show transferSize > 0",
+      "passed": true,
+      "detail": "0 violations of 120"
+    },
+    {
+      "check": "Warm records show transferSize = 0",
+      "passed": true,
+      "detail": "0 violations of 120"
+    },
+    {
+      "check": "Warm records report a cache delivery type",
+      "passed": true,
+      "detail": "{\"cache\": 120}"
+    },
+    {
+      "check": "No duplicate trial records",
+      "passed": true,
+      "detail": "0 duplicates"
+    },
+    {
+      "check": "Trial numbering is contiguous",
+      "passed": true,
+      "detail": "trials [1, 2, 3]"
+    },
+    {
+      "check": "No required field is missing",
+      "passed": true,
+      "detail": "0 missing values"
+    },
+    {
+      "check": "CSV and JSON reload consistently",
+      "passed": true,
+      "detail": "CSV 240 rows; JSON 240 records"
+    },
+    {
+      "check": "Runner recorded metadata",
+      "passed": true,
+      "detail": "Chromium 160.0.8195.19 on Intel(R) Celeron(R) CPU 3865U @ 1.80GHz"
+    }
+  ],
+  "checksRun": 17,
+  "checksFailed": 0,
+  "status": "PASSED"
+}

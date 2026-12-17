@@ -1,0 +1,27 @@
+{
+  "name": "website",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js",
+    "start:v2": "PORT=3001 IMAGEBENCH_DATASET=../dataset/converted_v2 node server.js",
+    "experiment": "node src/run-experiment.js",
+    "pilot:v2": "node src/run-experiment-v2.js --trials 1 --pilot --base-url http://127.0.0.1:3001 --dataset ../dataset/converted_v2",
+    "experiment:v2": "node src/run-experiment-v2.js --trials 10 --base-url http://127.0.0.1:3001 --dataset ../dataset/converted_v2",
+    "quality": "../.venv/bin/python analyze-image-quality.py",
+    "analyze": "../.venv/bin/python analyze-final-results.py",
+    "figures": "../.venv/bin/python generate-figures.py",
+    "validate": "../.venv/bin/python validate-final-results.py"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.0"
+  }
+}

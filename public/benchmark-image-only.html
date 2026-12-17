@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ImageBench - Image Only Test</title>
+    <meta name="robots" content="noindex">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        html, body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            min-height: 100%;
+            background: #ffffff;
+        }
+
+        #target-image {
+            display: block;
+            width: 1200px;
+            height: 800px;
+            max-width: 100%;
+            object-fit: contain;
+        }
+    </style>
+</head>
+<body>
+
+    <img
+        id="target-image"
+        width="1200"
+        height="800"
+        alt="Experimental image"
+        loading="eager"
+        fetchpriority="high"
+        decoding="async"
+    >
+
+    <script>
+        (() => {
+            const params = new URLSearchParams(location.search);
+
+            const image = params.get("image");
+            const format = params.get("format");
+
+            const allowedFormats = ["jpeg", "png", "webp", "avif"];
+
+            window.__imageBenchImageStatus = "pending";
+            window.__imageBenchImageError = null;
+
+            const target = document.getElementById("target-image");
+
+            if (
+                !image ||
+                !/^[a-zA-Z0-9_-]+$/.test(image) ||
+                !allowedFormats.includes(format)
+            ) {
+                window.__imageBenchImageStatus = "invalid";
+                return;
+            }
+
+            const extension = format === "jpeg" ? "jpg" : format;
+
+            const imageUrl =
+                `/images/${format}/${encodeURIComponent(image)}.${extension}`;
+
+            target.addEventListener("load", () => {
+                window.__imageBenchImageStatus = "loaded";
+            }, { once: true });
+
+            target.addEventListener("error", () => {
+                window.__imageBenchImageStatus = "error";
+                window.__imageBenchImageError = "Image failed to load";
+            }, { once: true });
+
+            target.src = imageUrl;
+        })();
+    </script>
+
+</body>
+</html>

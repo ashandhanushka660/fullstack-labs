@@ -1,0 +1,21 @@
+{
+  "project": "ImageBench",
+  "researchTopic": "Image Compression Formats on Page Load Time",
+  "formats": ["jpeg", "png", "webp", "avif"],
+  "imageDirectory": "../dataset/converted",
+  "finalDataset": "../dataset/converted_v2",
+  "finalBenchmark": "benchmark-v2.html",
+  "imageWidth": 1200,
+  "imageHeight": 800,
+  "displayWidth": 600,
+  "displayHeight": 400,
+  "defaultTrials": 10,
+  "cacheModes": ["cold", "warm"],
+  "metrics": [
+    "pageLoadTime",
+    "firstContentfulPaint",
+    "largestContentfulPaint",
+    "imageLoadTime",
+    "transferSize"
+  ]
+}
