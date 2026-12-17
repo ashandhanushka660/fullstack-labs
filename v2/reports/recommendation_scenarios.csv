@@ -1,0 +1,9 @@
+scenario,recommended,decisiveEvidence,evidenceType,caveat
+Bytes/served data dominate (bandwidth-constrained users),AVIF,smallest cold transfer (4374 B vs 40460 B for JPEG),measured,Decode cost was higher on this CPU; validate on the target device class.
+Low-power client or decode-sensitive page (slow CPU),PNG,earliest cold FCP/LCP means among the four formats on the 2-core Celeron test machine,measured (this hardware only),PNG is lossless but its bytes are larger than AVIF; the result is specific to this CPU and dataset.
+Lossless fidelity is mandatory,PNG,only lossless format; PSNR/SSIM 1.0 by construction,measured / definitional,Larger than AVIF and WebP on every image.
+Transparency must be preserved in this pipeline,PNG or WebP,JPEG and AVIF variants in this dataset discard alpha (white composite); PNG and WebP preserve it,measured (conversion audit),"One transparent source image only; AVIF can carry alpha in other encoders, so this is a pipeline result, not a codec limit."
+Broad compatibility with modern encoders available,WebP,"intermediate bytes, alpha preserved, no significant cold LCP penalty versus PNG",measured,"Compatibility level itself is a design assumption, not measured here."
+Maximum compatibility / legacy clients,JPEG,not measured; compatibility is an assumption,assumption,JPEG produced the largest files and lowest lossy SSIM in this dataset.
+Flat-colour illustration or UI artwork,PNG,"PNG was smaller than JPEG on all ten images and smaller than WebP on nine of ten, and it had the earliest cold FCP and LCP means",measured (this dataset),"Does not generalise to photographs, where PNG is usually far larger."
+Photographic content on a fast connection,Insufficient evidence,the dataset contains no real photographs; all ten images are procedurally generated,not measured,"The 'Photographic' category in section 3 describes subject matter, not image provenance. A real photographic dataset is required before recommending a format."

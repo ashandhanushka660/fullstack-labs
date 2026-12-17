@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101827">
+  <title>ImageBench | Research Laboratory</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-icon">IB</div>
+      <div>
+        <strong>ImageBench</strong>
+        <small>RESEARCH LAB</small>
+      </div>
+    </div>
+
+    <nav>
+      <button class="nav-link active" data-section="dashboard">▦ Dashboard</button>
+      <button class="nav-link" data-section="explorer">▧ Dataset Explorer</button>
+      <button class="nav-link" data-section="comparison">◫ Format Comparison</button>
+      <button class="nav-link" data-section="testing">◉ Performance Testing</button>
+      <button class="nav-link" data-section="results">▤ Research Results</button>
+    </nav>
+
+    <div class="sidebar-bottom">
+      <span class="status-dot"></span>
+      Local research environment
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div>
+        <h1 id="page-title">Dashboard</h1>
+        <p>Image compression and web performance research</p>
+      </div>
+      <div class="server-status"><span class="status-dot"></span> Server connected</div>
+    </header>
+
+    <section id="dashboard" class="section active">
+      <div class="welcome">
+        <div>
+          <span class="eyebrow">RESEARCH PROJECT</span>
+          <h2>Image Compression Formats<br>on Page Load Time</h2>
+          <p>Compare image formats, measure browser performance and collect experimental evidence.</p>
+        </div>
+        <div class="welcome-mark">IB</div>
+      </div>
+
+      <div class="stats-grid">
+        <article class="stat-card">
+          <span>Original images</span>
+          <strong id="original-count">10</strong>
+          <small>Source dataset</small>
+        </article>
+        <article class="stat-card">
+          <span>Converted images</span>
+          <strong id="converted-count">40</strong>
+          <small>Four image formats</small>
+        </article>
+        <article class="stat-card">
+          <span>Image formats</span>
+          <strong>04</strong>
+          <small>JPEG · PNG · WebP · AVIF</small>
+        </article>
+        <article class="stat-card">
+          <span>Recorded trials</span>
+          <strong id="trial-count">0</strong>
+          <small>Browser measurements</small>
+        </article>
+      </div>
+
+      <div class="panel">
+        <div class="panel-heading">
+          <div>
+            <h3>Experimental dataset</h3>
+            <p>Available image variants by format</p>
+          </div>
+        </div>
+        <div id="format-summary" class="format-summary"></div>
+      </div>
+
+      <div class="panel">
+        <h3>Research workflow</h3>
+        <div class="workflow">
+          <div><b>01</b><strong>Dataset preparation</strong><small>Completed</small></div>
+          <div><b>02</b><strong>Image conversion</strong><small>Completed</small></div>
+          <div><b>03</b><strong>Browser testing</strong><small>Next stage</small></div>
+          <div><b>04</b><strong>Statistical analysis</strong><small>Pending</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="explorer" class="section">
+      <div class="section-intro">
+        <h2>Dataset Explorer</h2>
+        <p>Inspect your converted images and their formats.</p>
+      </div>
+      <div class="toolbar">
+        <select id="explorer-format">
+          <option value="all">All formats</option>
+          <option value="jpeg">JPEG</option>
+          <option value="png">PNG</option>
+          <option value="webp">WebP</option>
+          <option value="avif">AVIF</option>
+        </select>
+        <input id="image-search" placeholder="Search image names...">
+      </div>
+      <div id="image-grid" class="image-grid"></div>
+    </section>
+
+    <section id="comparison" class="section">
+      <div class="section-intro">
+        <h2>Format Comparison</h2>
+        <p>Compare the four encoded versions of the same original image.</p>
+      </div>
+      <div class="panel">
+        <label for="comparison-image">Select source image</label>
+        <select id="comparison-image"></select>
+        <div id="comparison-grid" class="comparison-grid"></div>
+      </div>
+    </section>
+
+    <section id="testing" class="section">
+      <div class="section-intro">
+        <h2>Performance Testing</h2>
+        <p>Configure browser experiments. Measurements will be collected by Playwright.</p>
+      </div>
+      <div class="panel test-config">
+        <label for="test-image">Image</label>
+        <select id="test-image"></select>
+
+        <label for="test-format">Format</label>
+        <select id="test-format">
+          <option value="jpeg">JPEG</option>
+          <option value="png">PNG</option>
+          <option value="webp">WebP</option>
+          <option value="avif">AVIF</option>
+        </select>
+
+        <label for="test-cache">Cache condition</label>
+        <select id="test-cache">
+          <option value="cold">Cold cache</option>
+          <option value="warm">Warm cache</option>
+        </select>
+
+        <label for="test-trials">Number of trials</label>
+        <input id="test-trials" type="number" min="1" max="30" value="10">
+
+        <button id="run-test" class="primary-button" disabled>Testing engine coming next</button>
+        <p id="test-message" class="muted">The measurement engine will be connected in the next development step.</p>
+      </div>
+    </section>
+
+    <section id="results" class="section">
+      <div class="section-intro">
+        <h2>Research Results</h2>
+        <p>Experimental measurements and downloadable datasets.</p>
+      </div>
+      <div class="panel">
+        <div class="panel-heading">
+          <h3>Recorded browser trials</h3>
+          <button id="export-results" class="secondary-button">Export CSV</button>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Image</th><th>Format</th><th>Cache</th>
+                <th>Trial</th><th>Load time</th><th>FCP</th><th>LCP</th>
+              </tr>
+            </thead>
+            <tbody id="results-body">
+              <tr><td colspan="7">No browser trials recorded yet.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>

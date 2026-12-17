@@ -1,0 +1,34 @@
+{
+  "name": "imagebench-v2",
+  "version": "2.0.0",
+  "private": true,
+  "description": "ImageBench V2 - controlled JPEG/PNG/WebP/AVIF page-load experiment and recommendation tool",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "pilot": "node src/run-experiment-v2.js --mode pilot",
+    "experiment": "node src/run-experiment-v2.js --mode full",
+    "dataset": "../.venv/bin/python src/validate-dataset.py",
+    "conversion-audit": "../.venv/bin/python src/conversion-audit.py",
+    "validate-pilot": "../.venv/bin/python src/validate-pilot.py",
+    "validate": "../.venv/bin/python src/validate-results-v2.py",
+    "quality": "../.venv/bin/python src/analyze-quality-v2.py",
+    "analyze": "../.venv/bin/python src/analyze-results-v2.py",
+    "figures": "../.venv/bin/python src/generate-figures-v2.py",
+    "recommend": "../.venv/bin/python src/recommendation.py",
+    "compare-runs": "../.venv/bin/python src/compare-runs.py",
+    "preservation": "../.venv/bin/python src/verify-preservation.py",
+    "reports": "../.venv/bin/python src/build-v2-reports.py"
+  },
+  "keywords": [
+    "image-compression",
+    "web-performance",
+    "largest-contentful-paint",
+    "avif",
+    "webp"
+  ],
+  "license": "ISC",
+  "comments": {
+    "dependencies": "Express and Playwright are resolved from ../../website/node_modules. Run `npm ci` in website/ (not here) to install them."
+  }
+}

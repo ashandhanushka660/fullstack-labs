@@ -1,0 +1,9 @@
+format,cacheMode,totalSuccessRecords,validImageLcp,validImageLcpPercent,noLcpEntry,wrongElement,wrongUrl,anomalyReasons
+JPEG,cold,100,100,100.0,0,0,0,{}
+JPEG,warm,100,100,100.0,0,0,0,{}
+PNG,cold,100,100,100.0,0,0,0,{}
+PNG,warm,100,100,100.0,0,0,0,{}
+WebP,cold,100,100,100.0,0,0,0,{}
+WebP,warm,100,100,100.0,0,0,0,{}
+AVIF,cold,100,100,100.0,0,0,0,{}
+AVIF,warm,100,100,100.0,0,0,0,{}

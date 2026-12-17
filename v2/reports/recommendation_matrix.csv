@@ -1,0 +1,5 @@
+format,totalBytes,averageBytes,totalReductionVsPngPercent,meanPsnr,meanSsim,transferCold,fcpCold,lcpCold,fcpWarm,lcpWarm,preservesAlpha,lossless,scoreEncodedSize,scoreTransferSize,scoreColdFcp,scoreColdLcp,scoreQuality,compositeScore,rank
+PNG,112269,11226.9,15.022,,1.0,11526.9,71.36,72.72,58.76,60.08,True,True,0.8018,0.8018,1.0,1.0,1.0,0.9207,1
+WebP,172122,17212.2,-30.282,40.8481,0.990139,17512.2,74.04,74.96,61.72,64.08,True,False,0.6359,0.6359,0.75,0.7926,0.4034,0.6436,2
+AVIF,40741,4074.1,69.162,41.7398,0.992573,4374.1,82.08,83.52,65.24,67.44,False,False,1.0,1.0,0.0,0.0,0.5506,0.5101,3
+JPEG,401600,40160.0,-203.978,40.0458,0.983472,40460.0,77.0,81.24,61.44,65.28,False,False,0.0,0.0,0.4739,0.2111,0.0,0.137,4

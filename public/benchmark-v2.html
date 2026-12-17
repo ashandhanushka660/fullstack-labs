@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ImageBench v2 controlled benchmark</title>
+  <meta name="robots" content="noindex">
+
+  <style>
+    /* The page contains no rendered text so that the experimental image is
+       the only plausible Largest Contentful Paint candidate. */
+    html,
+    body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      background: #ffffff;
+      overflow: hidden;
+    }
+
+    #target-image {
+      display: block;
+      width: 600px;
+      height: 400px;
+      max-width: none;
+    }
+  </style>
+
+  <script>
+    /*
+     * The observer is installed in <head>, before the image element is
+     * created or any image request is issued. The same page is used for all
+     * four formats.
+     */
+    window.__bench = {
+      lcpEntries: [],
+      finalLcp: null,
+      observerSupported: false,
+      observerError: null,
+      imageStatus: "pending",
+      imageError: null,
+      expectedUrl: null,
+      insertedAt: null,
+      srcSetAt: null,
+      loadEventAt: null,
+      decodeResolvedAt: null,
+      decodeError: null
+    };
+
+    if ("PerformanceObserver" in window) {
+      try {
+        const observer = new PerformanceObserver((list) => {
+          for (const entry of list.getEntries()) {
+            const rect = entry.element && entry.element.getBoundingClientRect
+              ? entry.element.getBoundingClientRect()
+              : null;
+
+            const record = {
+              startTime: entry.startTime,
+              size: entry.size,
+              element: entry.element ? entry.element.tagName : null,
+              elementId: entry.element ? entry.element.id || null : null,
+              url: entry.url || null,
+              loadTime: entry.loadTime ?? null,
+              renderTime: entry.renderTime ?? null,
+              width: rect ? rect.width : null,
+              height: rect ? rect.height : null
+            };
+
+            window.__bench.lcpEntries.push(record);
+            window.__bench.finalLcp = record;
+          }
+        });
+
+        observer.observe({
+          type: "largest-contentful-paint",
+          buffered: true
+        });
+
+        window.__bench.observerSupported = true;
+      } catch (error) {
+        window.__bench.observerError = String(error);
+      }
+    }
+  </script>
+</head>
+
+<body>
+  <script>
+    (() => {
+      const params = new URLSearchParams(location.search);
+
+      const image = params.get("image");
+      const format = params.get("format");
+
+      // Diagnostic-only switches. The final experiment uses the defaults and
+      // applies exactly the same values to every format.
+      const decoding = params.get("decoding") === "sync" ? "sync" : "async";
+
+      // Natural image dimensions are 1200 x 800 for every variant. The CSS
+      // display size is a controlled constant. The default (600 x 400) keeps
+      // every encoded variant above Chrome's 0.05 bits-per-displayed-pixel
+      // LCP eligibility threshold; see the project audit.
+      const displayWidth = Number(params.get("displayWidth") || 600);
+      const displayHeight = Number(params.get("displayHeight") || 400);
+
+      const allowedFormats = ["jpeg", "png", "webp", "avif"];
+
+      if (
+        !image ||
+        !/^[a-zA-Z0-9_-]+$/.test(image) ||
+        !allowedFormats.includes(format) ||
+        !Number.isInteger(displayWidth) ||
+        !Number.isInteger(displayHeight) ||
+        displayWidth < 100 || displayWidth > 2000 ||
+        displayHeight < 100 || displayHeight > 2000
+      ) {
+        window.__bench.imageStatus = "invalid";
+        window.__bench.imageError = "Invalid benchmark parameters";
+        return;
+      }
+
+      const extension = format === "jpeg" ? "jpg" : format;
+      const imageUrl =
+        `/images/${format}/${encodeURIComponent(image)}.${extension}`;
+
+      window.__bench.expectedUrl = new URL(imageUrl, location.origin).href;
+      window.__bench.displayWidth = displayWidth;
+      window.__bench.displayHeight = displayHeight;
+
+      // Create and insert the image dynamically using the identical procedure
+      // for every format. The element is appended before its src is assigned.
+      const target = document.createElement("img");
+      target.id = "target-image";
+      target.alt = "Experimental image";
+      target.width = 1200;
+      target.height = 800;
+      target.style.width = `${displayWidth}px`;
+      target.style.height = `${displayHeight}px`;
+      target.loading = "eager";
+      target.fetchPriority = "high";
+      target.decoding = decoding;
+
+      target.addEventListener("load", () => {
+        window.__bench.imageStatus = "loaded";
+        window.__bench.loadEventAt = performance.now();
+
+        if (typeof target.decode === "function") {
+          target.decode().then(
+            () => {
+              window.__bench.decodeResolvedAt = performance.now();
+            },
+            (error) => {
+              window.__bench.decodeError = String(error);
+            }
+          );
+        }
+      }, { once: true });
+
+      target.addEventListener("error", () => {
+        window.__bench.imageStatus = "error";
+        window.__bench.imageError = "Image failed to load";
+      }, { once: true });
+
+      document.body.appendChild(target);
+      window.__bench.insertedAt = performance.now();
+
+      target.src = imageUrl;
+      window.__bench.srcSetAt = performance.now();
+    })();
+  </script>
+</body>
+</html>

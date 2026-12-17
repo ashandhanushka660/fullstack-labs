@@ -1,0 +1,5 @@
+format,images,total_original_bytes,total_compressed_bytes,total_compression_ratio,total_size_reduction_percent,mean_size_reduction_percent,mean_psnr_db,min_psnr_db,max_psnr_db,mean_ssim,min_ssim,max_ssim,mean_bits_per_pixel,lossless_images,alpha_preserved_images,quality_setting
+JPEG,10,132115,401600,0.329,-203.978,-210.994,40.0458,34.2559,45.5106,0.983472,0.960582,0.99529,0.334667,0,0,"Quality 85, optimize, progressive"
+PNG,10,132115,112269,1.1768,15.022,14.324,,,,1.0,1.0,1.0,0.093558,10,1,"Lossless, optimize=True"
+WebP,10,132115,172122,0.7676,-30.282,-28.477,40.8481,35.1833,45.6964,0.990139,0.978387,0.99673,0.143435,0,1,"Quality 80, method 6"
+AVIF,10,132115,40741,3.2428,69.162,69.311,41.7398,35.439,46.4295,0.992573,0.982812,0.997578,0.033951,0,0,"libaom-av1 CRF 30, yuv420p"

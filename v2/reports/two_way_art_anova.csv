@@ -1,0 +1,22 @@
+metric,metricLabel,effect,test,F,df1,df2,pValue,partialEtaSquared,nSubjects
+pageLoadTime,Page load time,format,Aligned-rank two-way within-subject ANOVA,1.2525,3,27,0.3103633318833275,0.1222,10
+pageLoadTime,Page load time,cache,Aligned-rank two-way within-subject ANOVA,81.3611,1,9,8.384069542083576e-06,0.9004,10
+pageLoadTime,Page load time,interaction,Aligned-rank two-way within-subject ANOVA,0.3411,3,27,0.7957858511901655,0.0365,10
+fcp,First Contentful Paint,format,Aligned-rank two-way within-subject ANOVA,5.3546,3,27,0.005029266480573414,0.373,10
+fcp,First Contentful Paint,cache,Aligned-rank two-way within-subject ANOVA,146.9672,1,9,7.058897008743999e-07,0.9423,10
+fcp,First Contentful Paint,interaction,Aligned-rank two-way within-subject ANOVA,0.1511,3,27,0.9280901838369754,0.0165,10
+lcp,Largest Contentful Paint (valid image candidates),format,Aligned-rank two-way within-subject ANOVA,5.1448,3,27,0.0060705614242559875,0.3637,10
+lcp,Largest Contentful Paint (valid image candidates),cache,Aligned-rank two-way within-subject ANOVA,126.2458,1,9,1.345826184684681e-06,0.9335,10
+lcp,Largest Contentful Paint (valid image candidates),interaction,Aligned-rank two-way within-subject ANOVA,0.1657,3,27,0.9185529534376663,0.0181,10
+imageLoadTime,Image resource duration,format,Aligned-rank two-way within-subject ANOVA,1.3337,3,27,0.2840841992581579,0.1291,10
+imageLoadTime,Image resource duration,cache,Aligned-rank two-way within-subject ANOVA,266.3122,1,9,5.414364271636757e-08,0.9673,10
+imageLoadTime,Image resource duration,interaction,Aligned-rank two-way within-subject ANOVA,0.4438,3,27,0.7236462052950535,0.047,10
+transferSize,Transfer size,format,Aligned-rank two-way within-subject ANOVA,139.5576,3,27,1.50827832184141e-16,0.9394,10
+transferSize,Transfer size,cache,Aligned-rank two-way within-subject ANOVA,706.3151,1,9,7.309370874755117e-10,0.9874,10
+transferSize,Transfer size,interaction,Aligned-rank two-way within-subject ANOVA,139.5576,3,27,1.5082783218413972e-16,0.9394,10
+encodedBodySize,Encoded body size,format,Aligned-rank two-way within-subject ANOVA,139.5576,3,27,1.5082783218413928e-16,0.9394,10
+encodedBodySize,Encoded body size,cache,Aligned-rank two-way within-subject ANOVA,,1,9,,,10
+encodedBodySize,Encoded body size,interaction,Aligned-rank two-way within-subject ANOVA,,3,27,,,10
+decodedBodySize,Decoded HTTP body size,format,Aligned-rank two-way within-subject ANOVA,139.5576,3,27,1.5082783218413928e-16,0.9394,10
+decodedBodySize,Decoded HTTP body size,cache,Aligned-rank two-way within-subject ANOVA,,1,9,,,10
+decodedBodySize,Decoded HTTP body size,interaction,Aligned-rank two-way within-subject ANOVA,,3,27,,,10

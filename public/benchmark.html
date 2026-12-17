@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>ImageBench Benchmark</title>
+  <meta name="robots" content="noindex">
+
+  <script>
+    // Store the latest Largest Contentful Paint measurement.
+    window.__imageBenchLcp = null;
+
+    if ("PerformanceObserver" in window) {
+      try {
+        const observer = new PerformanceObserver((list) => {
+          const entries = list.getEntries();
+
+          if (entries.length > 0) {
+            window.__imageBenchLcp =
+              entries[entries.length - 1].startTime;
+          }
+        });
+
+        observer.observe({
+          type: "largest-contentful-paint",
+          buffered: true
+        });
+
+        window.__imageBenchLcpSupported = true;
+      } catch (error) {
+        window.__imageBenchLcpSupported = false;
+      }
+    }
+
+    window.__imageBenchImageStatus = "pending";
+    window.__imageBenchImageError = null;
+  </script>
+</head>
+
+<body>
+  <main>
+    <h1>ImageBench controlled image test</h1>
+
+    <p>Single-image browser performance experiment.</p>
+
+    <p id="image-status">Preparing image...</p>
+
+    <img
+      id="target-image"
+      alt="Experimental image"
+      width="1200"
+      height="800"
+      loading="eager"
+      fetchpriority="high"
+      decoding="async"
+      style="display:block;max-width:100%;height:auto"
+    >
+  </main>
+
+  <script>
+    (() => {
+      const params = new URLSearchParams(location.search);
+
+      const image = params.get("image");
+      const format = params.get("format");
+
+      const allowed = ["jpeg", "png", "webp", "avif"];
+
+      const target = document.getElementById("target-image");
+      const status = document.getElementById("image-status");
+
+      if (
+        !image ||
+        !/^[a-zA-Z0-9_-]+$/.test(image) ||
+        !allowed.includes(format)
+      ) {
+        status.textContent = "Invalid benchmark parameters";
+        window.__imageBenchImageStatus = "invalid";
+        return;
+      }
+
+      const extension = format === "jpeg" ? "jpg" : format;
+
+      const imageUrl =
+        `/images/${format}/${encodeURIComponent(image)}.${extension}`;
+
+      window.__imageBenchExpectedUrl =
+        new URL(imageUrl, location.origin).href;
+
+      target.addEventListener("load", () => {
+        window.__imageBenchImageStatus = "loaded";
+
+        status.textContent =
+          `Image loaded: ${target.naturalWidth} × ${target.naturalHeight}`;
+      });
+
+      target.addEventListener("error", () => {
+        window.__imageBenchImageStatus = "error";
+        window.__imageBenchImageError = "Image failed to load";
+
+        status.textContent = "Image loading failed";
+      });
+
+      target.src = imageUrl;
+    })();
+  </script>
+</body>
+</html>

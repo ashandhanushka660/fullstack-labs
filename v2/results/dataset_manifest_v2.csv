@@ -1,0 +1,41 @@
+source_image,format,width,height,colour_mode,decoded_has_alpha,file_size_bytes,encoder_setting,source_mode,source_has_alpha,source_size_bytes,alpha_handling,output_md5,source_md5
+01_sunset_landscape.png,JPEG,1200,800,RGB,False,33645,Quality 85; optimize; progressive,RGB,False,14226,Not applicable,f7c766150d50ac67c1f39d9324859a26,d30d52d24f21cebd51eaf7ca33c392f2
+01_sunset_landscape.png,PNG,1200,800,RGB,False,11541,Lossless; optimize=True,RGB,False,14226,Not applicable (source RGB),13f9081b8392e070c4e141fc56d791dc,d30d52d24f21cebd51eaf7ca33c392f2
+01_sunset_landscape.png,WEBP,1200,800,RGB,False,12038,Quality 80; method 6,RGB,False,14226,Not applicable (source RGB),3fc89856cbbca3d2609df9abab5e7dc1,d30d52d24f21cebd51eaf7ca33c392f2
+01_sunset_landscape.png,AVIF,1200,800,RGB,False,3305,libaom-av1 CRF 30; yuv420p,RGB,False,14226,Not applicable,95345e7e835ed147c122d1359d6dbabe,d30d52d24f21cebd51eaf7ca33c392f2
+02_mountain_lake.png,JPEG,1200,800,RGB,False,40417,Quality 85; optimize; progressive,RGB,False,13500,Not applicable,56eed75f90de661c1ee6ca9c6c9259fe,8c14d7dc9205550388880b3cb102b991
+02_mountain_lake.png,PNG,1200,800,RGB,False,11076,Lossless; optimize=True,RGB,False,13500,Not applicable (source RGB),5f95ec70c53366182d36d292c6928725,8c14d7dc9205550388880b3cb102b991
+02_mountain_lake.png,WEBP,1200,800,RGB,False,13818,Quality 80; method 6,RGB,False,13500,Not applicable (source RGB),1356e270150d2654daa2485f142a53a6,8c14d7dc9205550388880b3cb102b991
+02_mountain_lake.png,AVIF,1200,800,RGB,False,3408,libaom-av1 CRF 30; yuv420p,RGB,False,13500,Not applicable,9cf1cf5ae653a858f75b6cd15b9c71c4,8c14d7dc9205550388880b3cb102b991
+03_city_night.png,JPEG,1200,800,RGB,False,58243,Quality 85; optimize; progressive,RGB,False,8158,Not applicable,c8122e31d9870d9688cf6c5b62bd7855,5fddbdb0cb9be5cc492ea7fc4e7d55f3
+03_city_night.png,PNG,1200,800,RGB,False,7355,Lossless; optimize=True,RGB,False,8158,Not applicable (source RGB),920ce1515549675d7a2f4f31eca7c8d8,5fddbdb0cb9be5cc492ea7fc4e7d55f3
+03_city_night.png,WEBP,1200,800,RGB,False,22422,Quality 80; method 6,RGB,False,8158,Not applicable (source RGB),cb9205e796ce50944a8ba248b9e3270b,5fddbdb0cb9be5cc492ea7fc4e7d55f3
+03_city_night.png,AVIF,1200,800,RGB,False,3996,libaom-av1 CRF 30; yuv420p,RGB,False,8158,Not applicable,58175161e797b727111303bda4a44989,5fddbdb0cb9be5cc492ea7fc4e7d55f3
+04_stylized_portrait.png,JPEG,1200,800,RGB,False,28557,Quality 85; optimize; progressive,RGB,False,11179,Not applicable,ab76a4def9fa88ed8ed9366084f91519,03d53384dafca2e5961c434249b7ab01
+04_stylized_portrait.png,PNG,1200,800,RGB,False,9617,Lossless; optimize=True,RGB,False,11179,Not applicable (source RGB),b8808de4bdc06860c5bb6598b731368c,03d53384dafca2e5961c434249b7ab01
+04_stylized_portrait.png,WEBP,1200,800,RGB,False,10588,Quality 80; method 6,RGB,False,11179,Not applicable (source RGB),9c7972dbb259a26e8297c0bc65007c9a,03d53384dafca2e5961c434249b7ab01
+04_stylized_portrait.png,AVIF,1200,800,RGB,False,2434,libaom-av1 CRF 30; yuv420p,RGB,False,11179,Not applicable,ffa531202190096070a8985bbf27e4f5,03d53384dafca2e5961c434249b7ab01
+05_product_bottle.png,JPEG,1200,800,RGB,False,20420,Quality 85; optimize; progressive,RGB,False,8942,Not applicable,ee0707a6b1c1d655deb0044b152d9c9d,3ef2e816a47bb2008507bc1d4c32d8b6
+05_product_bottle.png,PNG,1200,800,RGB,False,7753,Lossless; optimize=True,RGB,False,8942,Not applicable (source RGB),9647d94bd57707d1829e0d4b5ba420a5,3ef2e816a47bb2008507bc1d4c32d8b6
+05_product_bottle.png,WEBP,1200,800,RGB,False,6440,Quality 80; method 6,RGB,False,8942,Not applicable (source RGB),7bd45648724fce37c69951a0796f34d0,3ef2e816a47bb2008507bc1d4c32d8b6
+05_product_bottle.png,AVIF,1200,800,RGB,False,1794,libaom-av1 CRF 30; yuv420p,RGB,False,8942,Not applicable,4d5a6ce13afcbfcd9bf7c203cf3770ff,3ef2e816a47bb2008507bc1d4c32d8b6
+06_product_shoe.png,JPEG,1200,800,RGB,False,25596,Quality 85; optimize; progressive,RGB,False,9097,Not applicable,bbc7c783bd9d661a081b9de4fe48769f,93442ed9c2c2bab1786cae39ed9fe9f8
+06_product_shoe.png,PNG,1200,800,RGB,False,7540,Lossless; optimize=True,RGB,False,9097,Not applicable (source RGB),fcd64d25affa1b879a5faeb5d6d3c3b5,93442ed9c2c2bab1786cae39ed9fe9f8
+06_product_shoe.png,WEBP,1200,800,RGB,False,9970,Quality 80; method 6,RGB,False,9097,Not applicable (source RGB),ef2f1d75f33c5ff04b4f58817d62de71,93442ed9c2c2bab1786cae39ed9fe9f8
+06_product_shoe.png,AVIF,1200,800,RGB,False,2304,libaom-av1 CRF 30; yuv420p,RGB,False,9097,Not applicable,a5ab7936447fd3c0024e99b10cb923db,93442ed9c2c2bab1786cae39ed9fe9f8
+07_food_still_life.png,JPEG,1200,800,RGB,False,40862,Quality 85; optimize; progressive,RGB,False,17606,Not applicable,3d4aba50297511dbd007409eb93fbd3c,3d83cdf03b86abafe012180a8cc2af05
+07_food_still_life.png,PNG,1200,800,RGB,False,14833,Lossless; optimize=True,RGB,False,17606,Not applicable (source RGB),da1dc51426111009cb5c42be69fd9cc7,3d83cdf03b86abafe012180a8cc2af05
+07_food_still_life.png,WEBP,1200,800,RGB,False,17064,Quality 80; method 6,RGB,False,17606,Not applicable (source RGB),378a634b7e3ffcd3a231f68e45dfc2d2,3d83cdf03b86abafe012180a8cc2af05
+07_food_still_life.png,AVIF,1200,800,RGB,False,4723,libaom-av1 CRF 30; yuv420p,RGB,False,17606,Not applicable,8ee7d5283ec714c410d48647f596d821,3d83cdf03b86abafe012180a8cc2af05
+08_floral_illustration.png,JPEG,1200,800,RGB,False,30784,Quality 85; optimize; progressive,RGB,False,13174,Not applicable,cdfbbcbfe17a887797309d65fde6d6d5,83097d46c945aec0ebc5842f79b8feec
+08_floral_illustration.png,PNG,1200,800,RGB,False,11029,Lossless; optimize=True,RGB,False,13174,Not applicable (source RGB),9c0104b974a7fed647dfe51bee28fb5b,83097d46c945aec0ebc5842f79b8feec
+08_floral_illustration.png,WEBP,1200,800,RGB,False,13316,Quality 80; method 6,RGB,False,13174,Not applicable (source RGB),25271e6c886b57d913912e39557063ed,83097d46c945aec0ebc5842f79b8feec
+08_floral_illustration.png,AVIF,1200,800,RGB,False,3450,libaom-av1 CRF 30; yuv420p,RGB,False,13174,Not applicable,a2ac42e5ea743a6089238e4850c07c8e,83097d46c945aec0ebc5842f79b8feec
+09_geometric_graphic.png,JPEG,1200,800,RGB,False,93983,Quality 85; optimize; progressive,RGB,False,23917,Not applicable,b0eb52ed21d9a1480d30b347bb3e123e,6e59bb600e86bbb378c6dcacfa160c7d
+09_geometric_graphic.png,PNG,1200,800,RGB,False,19327,Lossless; optimize=True,RGB,False,23917,Not applicable (source RGB),d74c698a0e9f20dad96edb5f549b2af1,6e59bb600e86bbb378c6dcacfa160c7d
+09_geometric_graphic.png,WEBP,1200,800,RGB,False,48510,Quality 80; method 6,RGB,False,23917,Not applicable (source RGB),ca934efc030e0e34a85b7c15dad98de4,6e59bb600e86bbb378c6dcacfa160c7d
+09_geometric_graphic.png,AVIF,1200,800,RGB,False,8935,libaom-av1 CRF 30; yuv420p,RGB,False,23917,Not applicable,de30bd68e9f7e79b939e19e59024e421,6e59bb600e86bbb378c6dcacfa160c7d
+10_transparent_abstract.png,JPEG,1200,800,RGB,False,29093,Quality 85; optimize; progressive,RGBA,True,12316,Composited on white,59723d5e17ae82c6937b3b263325a8ec,d5e0f7cb08fff1b8dbeaa5684b5906ae
+10_transparent_abstract.png,PNG,1200,800,RGBA,True,12198,Lossless; optimize=True,RGBA,True,12316,Preserved,0790ee9a88ad2bc245112c7d73fa30f9,d5e0f7cb08fff1b8dbeaa5684b5906ae
+10_transparent_abstract.png,WEBP,1200,800,RGBA,True,17956,Quality 80; method 6,RGBA,True,12316,Preserved,92bd94847f0b44ef43ad9903aee10bb0,d5e0f7cb08fff1b8dbeaa5684b5906ae
+10_transparent_abstract.png,AVIF,1200,800,RGB,False,6392,libaom-av1 CRF 30; yuv420p,RGBA,True,12316,Composited on white,f2a43a07dfc41c526ab116209f33e16b,d5e0f7cb08fff1b8dbeaa5684b5906ae
